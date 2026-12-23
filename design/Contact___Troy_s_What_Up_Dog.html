@@ -1,0 +1,498 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Troy&#39;s What Up Dog</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80d87adc97ef306f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-ocean-teal': '#176080',
+        'playful-aqua': '#62C4C5',
+        'sunshine-yellow': '#F4C84F',
+        'warm-cream': '#F7E9A7',
+        'clean-white': '#FFFFFF',
+        'bubblegum-coral': '#E99B9A',
+        'light-primary': '#176080',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#125B81',
+        'light-on-primary-container': '#96D2FD',
+        'light-secondary': '#A04028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E99B9A',
+        'light-on-secondary-container': '#4A1212',
+        'light-tertiary': '#005E60',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#62C4C5',
+        'light-on-tertiary-container': '#002B2C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF7',
+        'light-on-background': '#17252B',
+        'light-surface': '#FFFDF7',
+        'light-surface-dim': '#E8E2D0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF7E3',
+        'light-surface-container': '#F7E9A7',
+        'light-surface-container-high': '#EFE3A0',
+        'light-surface-container-highest': '#E5D894',
+        'light-on-surface': '#17252B',
+        'light-surface-variant': '#DCE8EC',
+        'light-on-surface-variant': '#3D4D54',
+        'light-outline': '#62737A',
+        'light-outline-variant': '#B8C9CF',
+        'light-inverse-surface': '#176080',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#62C4C5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-brand-gold': '#6E5E00',
+        'light-on-brand-gold': '#FFFFFF',
+        'light-brand-gold-container': '#F4C84F',
+        'light-on-brand-gold-container': '#211B00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Baloo 2"', 'sans-serif'],
+        'body': ['"Baloo 2"', 'sans-serif'],
+        'label': ['"Baloo 2"', 'sans-serif'],
+        'mono': ['"Courier Prime"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&amp;family=Courier+Prime:wght@400;700&amp;family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col pb-24 md:pb-0">
+
+  <!-- Shared Top Header -->
+  <header class="sticky top-0 z-30 bg-deep-ocean-teal text-clean-white border-b border-playful-aqua/30 shadow-sm">
+    <div class="max-w-5xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: logo-header -->
+      <a href="../home/Home.html" data-component-id="logo-header" data-component-type="logo" data-component-variant="header" class="inline-flex items-center gap-gutter-sm rounded-lg p-gutter-xs transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAP_-BHBxGrTnR03YjvTSBHIZCn7URrYu33FQGRUDDLL6MqJeVkNcZehUgzIHDKo6YjVz_WDID28eSLPE6Qw6PY8C7FuvrWhxy9bJzJgjzVop7wqAnRRHLcQCaVJS_OdN-p_IllEZOiLNnPaNz7_bmX12frr-Y0WQ_mg6q4Olj2lyJCMKMJnmQi2wAqeVpLkSjIdDlrWXI1JrPXJzNzlhHfw5d_N-8n_BUlhazrh2SgThUJvBt0GW23i5dV" alt="Troy&#39;s What Up Dog logo" class="w-11 h-11 rounded-md object-cover bg-deep-ocean-teal border-2 border-clean-white shrink-0" data-stitch-original-src="8e9485390c2b09e3===../../uploads/troy-352ebf.png">
+        <span class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-clean-white leading-tight">Troy&#39;s What Up Dog</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-cream">Scottsdale &amp; Phoenix, AZ</span>
+        </span>
+      </a>
+
+      <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 transition-colors duration-state-change ease-state-change hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Expandable Mobile Navigation -->
+    <nav id="mobile-nav-drawer" aria-label="Primary navigation" hidden class="bg-deep-ocean-teal border-t border-playful-aqua/30 px-page-margin py-gutter-md">
+      <ul class="flex flex-col gap-gutter-xs">
+        <li>
+          <a href="../home/Home.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../about/About.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">About Troy</span>
+          </a>
+        </li>
+        <li>
+          <a href="../services/Services.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">Services &amp; Pricing</span>
+          </a>
+        </li>
+        <li>
+          <a href="../my-work/MyWork.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">My Work</span>
+          </a>
+        </li>
+        <li>
+          <a href="Contact.html" aria-current="page" class="flex items-center justify-between min-h-[48px] px-gutter-md rounded-md bg-light-primary-container text-sunshine-yellow font-label">
+            <span data-design-text-token="label-lg" class="text-label-lg">Request an Appointment</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">pets</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Page Hero -->
+    <section class="bg-deep-ocean-teal text-clean-white pt-gutter-lg pb-gutter-xl px-page-margin">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Scottsdale &amp; Phoenix, AZ</span>
+          </span>
+        </div>
+
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile md:text-display-lg text-clean-white text-balance">
+          Tell me about your dog.
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-cream text-pretty max-w-prose">
+          Call Troy directly or send an appointment request below. Sending a request starts the conversation—it’s not a confirmed booking until Troy follows up.
+        </p>
+
+        <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="tel:+19282323034" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-playful-aqua text-light-on-tertiary-container font-label shadow-sm transition-colors duration-state-change ease-state-change hover:bg-sunshine-yellow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Call Troy · (928) 232-3034</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Form + Direct Contact Grid -->
+    <section class="py-section px-page-margin bg-light-surface">
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Appointment Request Form -->
+        <div class="md:col-span-7 bg-light-surface-container-lowest rounded-xl border-2 border-playful-aqua p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-ocean-teal">
+              Request an Appointment
+            </h2>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+              This prototype form previews field validation and confirmation—please call <a href="tel:+19282323034" class="text-deep-ocean-teal underline">(928) 232-3034</a> to reach Troy directly.
+            </p>
+          </div>
+
+          <!-- Success State Banner (hidden until valid submit) -->
+          <div id="request-success" role="status" aria-live="polite" hidden class="bg-light-surface-container-low rounded-lg border-2 border-deep-ocean-teal p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-deep-ocean-teal text-[24px] shrink-0" aria-hidden="true">check_circle</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <p data-design-text-token="title-md" class="font-title text-title-md text-deep-ocean-teal">
+                Request received. Troy will follow up to confirm availability.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                This preview is not connected to a live inbox and is not a confirmed booking. Need a faster answer? Call <a href="tel:+19282323034" class="text-deep-ocean-teal underline">(928) 232-3034</a>.
+              </p>
+            </div>
+          </div>
+
+          <form id="appointment-request-form" novalidate class="flex flex-col gap-gutter-md">
+            <!-- Name -->
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Your name</span>
+              <input id="field-name" name="name" type="text" required placeholder="e.g. Jordan Miller" aria-describedby="error-name" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <span id="error-name" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">
+                Please enter your name so Troy knows who to ask for.
+              </span>
+            </label>
+
+            <!-- Phone or Email -->
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Phone or email</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">call</span>
+                <input id="field-contact" name="contact" type="text" required placeholder="(928) 232-3034 or you@example.com" aria-describedby="hint-contact error-contact" class="w-full min-h-[48px] pl-10 pr-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              </div>
+              <span id="hint-contact" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">How should Troy reach you to confirm availability?</span>
+              <span id="error-contact" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">
+                Please enter a phone number or email address.
+              </span>
+            </label>
+
+            <!-- ZIP Code & Service Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ZIP code</span>
+                <input id="field-zip" name="zip" type="text" inputmode="numeric" maxlength="5" required placeholder="e.g. 85251" aria-describedby="error-zip" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none font-mono">
+                <span id="error-zip" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">
+                  Enter a 5-digit Scottsdale or Phoenix ZIP code.
+                </span>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Service needed</span>
+                <select id="field-service" name="service" required aria-describedby="error-service" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                  <option value>Choose a service…</option>
+                  <option value="baths">Mobile Grooming — Warm Bath &amp; Brush</option>
+                  <option value="nail-trims">Mobile Grooming — Nail Trim</option>
+                  <option value="haircuts">Mobile Grooming — Haircut &amp; Styling</option>
+                  <option value="obedience-training">Dog Training — Obedience Training</option>
+                  <option value="behavior-modification">Dog Training — Behavior Modification Inquiry</option>
+                  <option value="trick-training">Dog Training — Trick Training</option>
+                  <option value="advanced-training">Dog Training — Advanced Training</option>
+                </select>
+                <span id="error-service" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">
+                  Please pick a grooming or training service.
+                </span>
+              </label>
+            </div>
+
+            <!-- Dog's Name & Breed/Size -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Dog’s name &amp; breed/size</span>
+              <input id="field-dog" name="dog" type="text" required placeholder="e.g. Cooper, 45 lb Australian Shepherd" aria-describedby="error-dog" class="min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              <span id="error-dog" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-light-error">
+                Please share your dog’s name and breed or approximate size.
+              </span>
+            </label>
+
+            <!-- Optional Notes -->
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Optional notes</span>
+              <textarea id="field-notes" name="notes" rows="3" placeholder="Coat condition, nervous habits, preferred days, or training goals…" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest text-light-on-surface placeholder:text-light-on-surface-variant border border-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none"></textarea>
+            </label>
+
+            <div class="pt-gutter-xs flex flex-col gap-gutter-xs">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Send Appointment Request</span>
+              </button>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+                A request is not a confirmed booking until Troy confirms availability.
+              </p>
+            </div>
+          </form>
+        </div>
+
+        <!-- Direct Contact & Service Area Card -->
+        <aside class="md:col-span-5 flex flex-col gap-gutter-md">
+          <div class="bg-deep-ocean-teal text-clean-white rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-clean-white">
+              Direct contact
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-cream text-pretty">
+              Prefer to talk it through? Call or text Troy directly to check route availability and pricing.
+            </p>
+
+            <a href="tel:+19282323034" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label shadow-sm transition-colors duration-state-change ease-state-change hover:bg-warm-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Call (928) 232-3034</span>
+            </a>
+
+            <!-- Email Review Slot -->
+            <div class="bg-light-primary-container rounded-lg border border-playful-aqua/40 p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-cream">Published Email</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm bg-sunshine-yellow text-light-on-brand-gold-container px-gutter-sm py-gutter-xs rounded-full">Review Slot</span>
+              </div>
+              <p data-design-text-token="mono-md" class="font-mono text-mono-md text-clean-white break-all">
+                troy@troyswhatupdog.com
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">
+                Email delivery is being confirmed—please call (928) 232-3034 for the fastest reply.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-light-surface-container-low rounded-xl border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-playful-aqua text-light-on-tertiary-container shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">local_shipping</span>
+              </span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Service Area</h3>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              Serving <strong>Scottsdale</strong> and the <strong>Phoenix, Arizona</strong> metro area. Because Troy comes to your driveway, there is no storefront drop-off location.
+            </p>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer (with bottom clearance for sticky mobile bar) -->
+  <footer class="bg-deep-ocean-teal text-clean-white pt-gutter-xl pb-24 md:pb-gutter-xl px-page-margin border-t-4 border-playful-aqua">
+    <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <!-- COMPONENT: logo-footer -->
+        <div data-component-id="logo-footer" data-component-type="logo" data-component-variant="footer" class="inline-flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAP_-BHBxGrTnR03YjvTSBHIZCn7URrYu33FQGRUDDLL6MqJeVkNcZehUgzIHDKo6YjVz_WDID28eSLPE6Qw6PY8C7FuvrWhxy9bJzJgjzVop7wqAnRRHLcQCaVJS_OdN-p_IllEZOiLNnPaNz7_bmX12frr-Y0WQ_mg6q4Olj2lyJCMKMJnmQi2wAqeVpLkSjIdDlrWXI1JrPXJzNzlhHfw5d_N-8n_BUlhazrh2SgThUJvBt0GW23i5dV" alt="Troy&#39;s What Up Dog logo" class="w-16 h-16 rounded-lg object-cover border-2 border-clean-white shrink-0" data-stitch-original-src="8e9485390c2b09e3===../../uploads/troy-352ebf.png">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-clean-white">Troy&#39;s What Up Dog</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">Scottsdale &amp; Phoenix, AZ</span>
+            <a href="tel:+19282323034" data-design-text-token="mono-md" class="font-mono text-mono-md text-clean-white underline hover:text-warm-cream">+1 (928) 232-3034</a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-sm">
+          <a href="https://www.troyswhatupdog.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">language</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Website</span>
+          </a>
+          <a href="https://www.instagram.com/troyswhatupdog" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/troyswhatupdog/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">thumb_up</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Facebook</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-playful-aqua/30 flex flex-wrap items-center justify-between gap-gutter-md text-warm-cream">
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="../home/Home.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Home</span></a>
+          <a href="../about/About.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">About</span></a>
+          <a href="../services/Services.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Services</span></a>
+          <a href="../my-work/MyWork.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">My Work</span></a>
+          <a href="Contact.html" class="font-label text-label-sm text-clean-white underline"><span data-design-text-token="label-sm">Contact</span></a>
+        </div>
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="#privacy-policy" class="font-label text-label-sm underline hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Privacy Notice</span></a>
+          <a href="#accessibility" class="font-label text-label-sm underline hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Accessibility</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Compact Sticky Mobile Action Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-clean-white border-t-2 border-deep-ocean-teal px-page-margin py-gutter-sm shadow-lg">
+    <div class="grid grid-cols-2 gap-gutter-sm">
+      <a href="tel:+19282323034" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded-full bg-deep-ocean-teal text-clean-white font-label shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Call Troy</span>
+      </a>
+      <a href="#appointment-request-form" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Request Form</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var expanded = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', String(!expanded));
+          drawer.hidden = expanded;
+        });
+      }
+
+      // Preselect ?service= if navigated from Services page
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var svc = params.get('service');
+        var select = document.getElementById('field-service');
+        if (svc && select) {
+          select.value = svc;
+        }
+      } catch (e) {}
+
+      var form = document.getElementById('appointment-request-form');
+      var successBox = document.getElementById('request-success');
+      if (form && successBox) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var valid = true;
+
+          function checkField(id, errId, testFn) {
+            var el = document.getElementById(id);
+            var err = document.getElementById(errId);
+            if (!el || !err) return;
+            var ok = testFn(el.value.trim());
+            el.setAttribute('aria-invalid', String(!ok));
+            el.classList.toggle('border-light-error', !ok);
+            el.classList.toggle('border-2', !ok);
+            el.classList.toggle('border-light-outline', ok);
+            err.hidden = ok;
+            if (!ok) valid = false;
+          }
+
+          checkField('field-name', 'error-name', function (v) { return v.length > 0; });
+          checkField('field-contact', 'error-contact', function (v) { return v.length > 4; });
+          checkField('field-zip', 'error-zip', function (v) { return /^\d{5}$/.test(v); });
+          checkField('field-service', 'error-service', function (v) { return v.length > 0; });
+          checkField('field-dog', 'error-dog', function (v) { return v.length > 0; });
+
+          if (valid) {
+            successBox.hidden = false;
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          } else {
+            successBox.hidden = true;
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

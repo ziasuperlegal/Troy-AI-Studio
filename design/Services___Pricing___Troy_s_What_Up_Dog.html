@@ -1,0 +1,578 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Pricing — Troy&#39;s What Up Dog</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="80d87adc97ef306f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-ocean-teal': '#176080',
+        'playful-aqua': '#62C4C5',
+        'sunshine-yellow': '#F4C84F',
+        'warm-cream': '#F7E9A7',
+        'clean-white': '#FFFFFF',
+        'bubblegum-coral': '#E99B9A',
+        'light-primary': '#176080',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#125B81',
+        'light-on-primary-container': '#96D2FD',
+        'light-secondary': '#A04028',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E99B9A',
+        'light-on-secondary-container': '#4A1212',
+        'light-tertiary': '#005E60',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#62C4C5',
+        'light-on-tertiary-container': '#002B2C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFDF7',
+        'light-on-background': '#17252B',
+        'light-surface': '#FFFDF7',
+        'light-surface-dim': '#E8E2D0',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FCF7E3',
+        'light-surface-container': '#F7E9A7',
+        'light-surface-container-high': '#EFE3A0',
+        'light-surface-container-highest': '#E5D894',
+        'light-on-surface': '#17252B',
+        'light-surface-variant': '#DCE8EC',
+        'light-on-surface-variant': '#3D4D54',
+        'light-outline': '#62737A',
+        'light-outline-variant': '#B8C9CF',
+        'light-inverse-surface': '#176080',
+        'light-inverse-on-surface': '#FFFFFF',
+        'light-inverse-primary': '#62C4C5',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'light-brand-gold': '#6E5E00',
+        'light-on-brand-gold': '#FFFFFF',
+        'light-brand-gold-container': '#F4C84F',
+        'light-on-brand-gold-container': '#211B00',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fredoka"', 'sans-serif'],
+        'headline': ['"Fredoka"', 'sans-serif'],
+        'title': ['"Baloo 2"', 'sans-serif'],
+        'body': ['"Baloo 2"', 'sans-serif'],
+        'label': ['"Baloo 2"', 'sans-serif'],
+        'mono': ['"Courier Prime"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['38px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&amp;family=Courier+Prime:wght@400;700&amp;family=Fredoka:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col pb-24 md:pb-0">
+
+  <!-- Shared Top Header -->
+  <header class="sticky top-0 z-30 bg-deep-ocean-teal text-clean-white border-b border-playful-aqua/30 shadow-sm">
+    <div class="max-w-5xl mx-auto px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: logo-header -->
+      <a href="../home/Home.html" data-component-id="logo-header" data-component-type="logo" data-component-variant="header" class="inline-flex items-center gap-gutter-sm rounded-lg p-gutter-xs transition-opacity duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAP_-BHBxGrTnR03YjvTSBHIZCn7URrYu33FQGRUDDLL6MqJeVkNcZehUgzIHDKo6YjVz_WDID28eSLPE6Qw6PY8C7FuvrWhxy9bJzJgjzVop7wqAnRRHLcQCaVJS_OdN-p_IllEZOiLNnPaNz7_bmX12frr-Y0WQ_mg6q4Olj2lyJCMKMJnmQi2wAqeVpLkSjIdDlrWXI1JrPXJzNzlhHfw5d_N-8n_BUlhazrh2SgThUJvBt0GW23i5dV" alt="Troy&#39;s What Up Dog logo" class="w-11 h-11 rounded-md object-cover bg-deep-ocean-teal border-2 border-clean-white shrink-0" data-stitch-original-src="8e9485390c2b09e3===../../uploads/troy-352ebf.png">
+        <span class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-clean-white leading-tight">Troy&#39;s What Up Dog</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-warm-cream">Scottsdale &amp; Phoenix, AZ</span>
+        </span>
+      </a>
+
+      <button type="button" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 transition-colors duration-state-change ease-state-change hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Expandable Mobile Navigation -->
+    <nav id="mobile-nav-drawer" aria-label="Primary navigation" hidden class="bg-deep-ocean-teal border-t border-playful-aqua/30 px-page-margin py-gutter-md">
+      <ul class="flex flex-col gap-gutter-xs">
+        <li>
+          <a href="../home/Home.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">Home</span>
+          </a>
+        </li>
+        <li>
+          <a href="../about/About.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">About Troy</span>
+          </a>
+        </li>
+        <li>
+          <a href="Services.html" aria-current="page" class="flex items-center justify-between min-h-[48px] px-gutter-md rounded-md bg-light-primary-container text-sunshine-yellow font-label">
+            <span data-design-text-token="label-lg" class="text-label-lg">Services &amp; Pricing</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">pets</span>
+          </a>
+        </li>
+        <li>
+          <a href="../my-work/MyWork.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">My Work</span>
+          </a>
+        </li>
+        <li>
+          <a href="../contact/Contact.html" class="flex items-center min-h-[48px] px-gutter-md rounded-md text-clean-white font-label hover:bg-light-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">Request an Appointment</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Page Hero -->
+    <section class="bg-deep-ocean-teal text-clean-white pt-gutter-lg pb-gutter-xl px-page-margin">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- COMPONENT: chip-with-icon -->
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs min-h-[36px] px-gutter-md py-gutter-xs rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Scottsdale &amp; Phoenix Metro</span>
+          </span>
+        </div>
+
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile md:text-display-lg text-clean-white text-balance">
+          Services &amp; Pricing
+        </h1>
+
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-warm-cream text-pretty max-w-prose">
+          One-on-one mobile grooming and dog training right at your home. Pick a service below to request a custom quote and check availability.
+        </p>
+
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap gap-gutter-sm pt-gutter-xs" role="group" aria-label="Filter services by category">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button type="button" data-filter="all" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="service-filter-chip inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+            <span data-design-text-token="label-lg" class="text-label-lg">All Services</span>
+          </button>
+
+          <!-- COMPONENT: chip-action -->
+          <button type="button" data-filter="grooming" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="service-filter-chip inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/50 font-label transition-colors duration-state-change ease-state-change hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+            <span data-design-text-token="label-lg" class="text-label-lg">Grooming</span>
+          </button>
+
+          <button type="button" data-filter="training" aria-pressed="false" class="service-filter-chip inline-flex items-center justify-center min-h-[40px] px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/50 font-label transition-colors duration-state-change ease-state-change hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+            <span data-design-text-token="label-lg" class="text-label-lg">Training</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile Grooming Section -->
+    <section id="grooming" data-category="grooming" class="service-section py-section px-page-margin bg-light-surface">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-deep-ocean-teal text-clean-white shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bathtub</span>
+            </span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-ocean-teal text-balance">
+              Mobile Grooming
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+            Calm, cage-free care inside Troy’s self-contained van parked outside your home.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest rounded-lg border-2 border-playful-aqua p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-tertiary-container bg-playful-aqua/30 px-gutter-sm py-gutter-xs rounded-full">Grooming</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Warm Baths</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Dogs needing a thorough wash, gentle blow-dry, brush-out, and ear cleaning without salon noise.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=baths" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request a Bath</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest rounded-lg border-2 border-playful-aqua p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-tertiary-container bg-playful-aqua/30 px-gutter-sm py-gutter-xs rounded-full">Grooming</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Nail Trims</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Dogs who get nervous at clinics or need quick, patient paw and nail upkeep right at your curb.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=nail-trims" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request Nail Trim</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest rounded-lg border-2 border-playful-aqua p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-tertiary-container bg-playful-aqua/30 px-gutter-sm py-gutter-xs rounded-full">Grooming</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Haircuts &amp; Styling</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Breeds needing full-body trims, tidy-ups, or desert-friendly comfort cuts tailored to coat type.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=haircuts" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request a Haircut</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dog Training Section -->
+    <section id="training" data-category="training" class="service-section py-section px-page-margin bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-sunshine-yellow text-light-on-brand-gold-container shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">pets</span>
+            </span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-ocean-teal text-balance">
+              Dog Training
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+            Practical, hands-on coaching in your neighborhood and home environment.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+          <article data-component-id="card-action-training" data-component-type="card" data-component-variant="action" class="h-full bg-clean-white rounded-lg border-2 border-sunshine-yellow p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-brand-gold-container bg-sunshine-yellow px-gutter-sm py-gutter-xs rounded-full">Training</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Obedience Training</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Puppies and adult dogs building everyday reliability with sit, stay, recall, and calm leash walking.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=obedience-training" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request Obedience Training</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action-training" data-component-type="card" data-component-variant="action" class="h-full bg-clean-white rounded-lg border-2 border-bubblegum-coral p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-secondary-container bg-bubblegum-coral px-gutter-sm py-gutter-xs rounded-full">Inquiry First</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Behavior Modification</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Dogs working through reactivity, fear, or specific habits. Starts with an inquiry so Troy can assess fit.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=behavior-modification" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Inquire About Behavior Fit</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action-training" data-component-type="card" data-component-variant="action" class="h-full bg-clean-white rounded-lg border-2 border-sunshine-yellow p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-brand-gold-container bg-sunshine-yellow px-gutter-sm py-gutter-xs rounded-full">Training</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Trick Training</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Curious dogs and owners who want fun mental enrichment, sharper focus, and playful new skills.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=trick-training" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request Trick Training</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action-training" data-component-type="card" data-component-variant="action" class="h-full bg-clean-white rounded-lg border-2 border-sunshine-yellow p-gutter-lg flex flex-col justify-between gap-gutter-md shadow-sm">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-brand-gold-container bg-sunshine-yellow px-gutter-sm py-gutter-xs rounded-full">Training</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-deep-ocean-teal">Advanced Training</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                <strong class="text-deep-ocean-teal">Who it’s for:</strong> Dogs with solid basics who are ready for higher-distraction proofing and off-leash reliability.
+              </p>
+            </header>
+            <footer class="pt-gutter-xs">
+              <a href="../contact/Contact.html?service=advanced-training" class="inline-flex items-center justify-center gap-gutter-xs w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-full bg-deep-ocean-teal text-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request Advanced Training</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Custom Estimates -->
+    <section id="pricing" class="py-section px-page-margin bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-5xl mx-auto">
+        <div class="bg-deep-ocean-teal text-clean-white rounded-xl p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md shadow-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="self-start font-label text-label-sm text-light-on-brand-gold-container bg-sunshine-yellow px-gutter-sm py-gutter-xs rounded-full">Transparent Quotes</span>
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-clean-white text-balance">
+              How pricing works
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-warm-cream text-pretty max-w-prose">
+              Every dog is different, so Troy quotes each visit directly—no one-size-fits-all packages or surprise add-ons. Share your dog’s breed, size, coat condition, or training goals and Troy will give you a clear estimate before anything is scheduled.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+            <div class="bg-light-primary-container rounded-md p-gutter-md border border-playful-aqua/30 flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-sunshine-yellow text-[22px]" aria-hidden="true">straighten</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-clean-white">Breed &amp; Size</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">Time in the van scales with coat length, size, and grooming needs.</p>
+            </div>
+            <div class="bg-light-primary-container rounded-md p-gutter-md border border-playful-aqua/30 flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-sunshine-yellow text-[22px]" aria-hidden="true">distance</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-clean-white">Service Area</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">Serving Scottsdale and the Phoenix metro area by neighborhood route.</p>
+            </div>
+            <div class="bg-light-primary-container rounded-md p-gutter-md border border-playful-aqua/30 flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-sunshine-yellow text-[22px]" aria-hidden="true">verified</span>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-clean-white">No Obligation</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">A request is not a confirmed booking—Troy confirms fit and pricing first.</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row flex-wrap gap-gutter-sm pt-gutter-xs">
+            <a href="tel:+19282323034" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-playful-aqua text-light-on-tertiary-container font-label shadow-sm transition-colors duration-state-change ease-state-change hover:bg-sunshine-yellow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clean-white">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Call Troy · (928) 232-3034</span>
+            </a>
+
+            <a href="../contact/Contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-lg py-gutter-sm rounded-full bg-clean-white text-deep-ocean-teal border-2 border-clean-white font-label transition-colors duration-state-change ease-state-change hover:bg-warm-cream focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calendar_month</span>
+              <span data-design-text-token="label-lg" class="text-label-lg">Request a Custom Quote</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Short FAQ -->
+    <section id="faq" class="py-section px-page-margin bg-light-surface-container-low border-t border-light-outline-variant">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-ocean-teal text-balance">
+            Quick questions
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+            Coverage, appointment requests, and what helps Troy prepare.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <details open class="bg-clean-white rounded-lg border border-light-outline-variant p-gutter-lg">
+            <summary class="font-title text-title-md text-deep-ocean-teal cursor-pointer list-none flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md">Which areas do you cover?</span>
+              <span class="material-symbols-outlined text-deep-ocean-teal shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface pt-gutter-sm text-pretty">
+              Troy serves Scottsdale and the Phoenix, Arizona metro area. Share your ZIP code when you call or send a request so he can confirm route availability in your neighborhood.
+            </p>
+          </details>
+
+          <details class="bg-clean-white rounded-lg border border-light-outline-variant p-gutter-lg">
+            <summary class="font-title text-title-md text-deep-ocean-teal cursor-pointer list-none flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md">Is submitting a request a confirmed booking?</span>
+              <span class="material-symbols-outlined text-deep-ocean-teal shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface pt-gutter-sm text-pretty">
+              No—sending a request starts the conversation. Troy will follow up directly by phone or email to confirm fit, share an estimate, and lock in an appointment time.
+            </p>
+          </details>
+
+          <details class="bg-clean-white rounded-lg border border-light-outline-variant p-gutter-lg">
+            <summary class="font-title text-title-md text-deep-ocean-teal cursor-pointer list-none flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="title-md">What information should I share about my dog?</span>
+              <span class="material-symbols-outlined text-deep-ocean-teal shrink-0" aria-hidden="true">expand_more</span>
+            </summary>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface pt-gutter-sm text-pretty">
+              Let Troy know your dog’s name, breed or approximate size, which grooming or training service you need, and any coat, handling, or behavior notes that help him plan a calm visit.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Shared Footer (with bottom clearance for sticky mobile bar) -->
+  <footer class="bg-deep-ocean-teal text-clean-white pt-gutter-xl pb-24 md:pb-gutter-xl px-page-margin border-t-4 border-playful-aqua">
+    <div class="max-w-5xl mx-auto flex flex-col gap-gutter-lg">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+        <!-- COMPONENT: logo-footer -->
+        <div data-component-id="logo-footer" data-component-type="logo" data-component-variant="footer" class="inline-flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAP_-BHBxGrTnR03YjvTSBHIZCn7URrYu33FQGRUDDLL6MqJeVkNcZehUgzIHDKo6YjVz_WDID28eSLPE6Qw6PY8C7FuvrWhxy9bJzJgjzVop7wqAnRRHLcQCaVJS_OdN-p_IllEZOiLNnPaNz7_bmX12frr-Y0WQ_mg6q4Olj2lyJCMKMJnmQi2wAqeVpLkSjIdDlrWXI1JrPXJzNzlhHfw5d_N-8n_BUlhazrh2SgThUJvBt0GW23i5dV" alt="Troy&#39;s What Up Dog logo" class="w-16 h-16 rounded-lg object-cover border-2 border-clean-white shrink-0" data-stitch-original-src="8e9485390c2b09e3===../../uploads/troy-352ebf.png">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-clean-white">Troy&#39;s What Up Dog</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-warm-cream">Scottsdale &amp; Phoenix, AZ</span>
+            <a href="tel:+19282323034" data-design-text-token="mono-md" class="font-mono text-mono-md text-clean-white underline hover:text-warm-cream">+1 (928) 232-3034</a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-sm">
+          <a href="https://www.troyswhatupdog.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">language</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Website</span>
+          </a>
+          <a href="https://www.instagram.com/troyswhatupdog" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/troyswhatupdog/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-full bg-light-primary-container text-clean-white border border-playful-aqua/40 font-label text-label-sm hover:bg-playful-aqua hover:text-light-on-tertiary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sunshine-yellow">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">thumb_up</span>
+            <span data-design-text-token="label-sm" class="text-label-sm">Facebook</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-gutter-md border-t border-playful-aqua/30 flex flex-wrap items-center justify-between gap-gutter-md text-warm-cream">
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="../home/Home.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Home</span></a>
+          <a href="../about/About.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">About</span></a>
+          <a href="Services.html" class="font-label text-label-sm text-clean-white underline"><span data-design-text-token="label-sm">Services</span></a>
+          <a href="../my-work/MyWork.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">My Work</span></a>
+          <a href="../contact/Contact.html" class="font-label text-label-sm hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Contact</span></a>
+        </div>
+        <div class="flex flex-wrap gap-gutter-md">
+          <a href="#privacy-policy" class="font-label text-label-sm underline hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Privacy Notice</span></a>
+          <a href="#accessibility" class="font-label text-label-sm underline hover:text-sunshine-yellow"><span data-design-text-token="label-sm">Accessibility</span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Compact Sticky Mobile Action Bar -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-clean-white border-t-2 border-deep-ocean-teal px-page-margin py-gutter-sm shadow-lg">
+    <div class="grid grid-cols-2 gap-gutter-sm">
+      <a href="tel:+19282323034" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded-full bg-deep-ocean-teal text-clean-white font-label shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Call Troy</span>
+      </a>
+      <a href="../contact/Contact.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md rounded-full bg-sunshine-yellow text-light-on-brand-gold-container font-label shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_month</span>
+        <span data-design-text-token="label-lg" class="text-label-lg">Book Visit</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (toggle && drawer) {
+        toggle.addEventListener('click', function () {
+          var expanded = toggle.getAttribute('aria-expanded') === 'true';
+          toggle.setAttribute('aria-expanded', String(!expanded));
+          drawer.hidden = expanded;
+        });
+      }
+
+      var chips = document.querySelectorAll('.service-filter-chip');
+      var sections = document.querySelectorAll('.service-section');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            var active = c === chip;
+            c.setAttribute('aria-pressed', String(active));
+            c.classList.toggle('bg-sunshine-yellow', active);
+            c.classList.toggle('text-light-on-brand-gold-container', active);
+            c.classList.toggle('bg-light-primary-container', !active);
+            c.classList.toggle('text-clean-white', !active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-playful-aqua/50', !active);
+          });
+          sections.forEach(function (sec) {
+            var cat = sec.getAttribute('data-category');
+            sec.hidden = filter !== 'all' && cat !== filter;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
